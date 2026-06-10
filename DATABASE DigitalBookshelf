@@ -1,0 +1,32 @@
+CREATE DATABASE DigitalBookshelf;
+USE DigitalBookshelf;
+CREATE TABLE Books (
+    Book_ID INT AUTO_INCREMENT PRIMARY KEY,
+    Title VARCHAR(100) NOT NULL,
+    Author VARCHAR(100) NOT NULL,
+    Genre VARCHAR(50),
+    Page_Count INT,
+    Status VARCHAR(20)
+);
+INSERT INTO Books
+(Title, Author, Genre, Page_Count, Status)
+VALUES
+('Learning SQL', 'Rahul Sharma', 'Education', 250, 'Reading'),
+('The Lost Journey', 'Priya Patel', 'Fiction', 180, 'Reading'),
+('Python Basics', 'Amit Kumar', 'Education', 320, 'Finished'),
+('Dreams and Reality', 'Neha Verma', 'Drama', 210, 'Reading'),
+('The Cricket Story', 'Rohit Singh', 'Sports', 275, 'Finished'),
+('Mystery of Mumbai', 'Pooja Desai', 'Mystery', 300, 'Reading'),
+('Digital World', 'Karan Mehta', 'Technology', 220, 'Reading'),
+('Life Lessons', 'Sneha Joshi', 'Self-Help', 190, 'Finished'),
+('Village Tales', 'Ankit Gupta', 'Fiction', 240, 'Reading'),
+('Success Formula', 'Riya Kulkarni', 'Motivation', 280, 'Reading');
+
+SELECT * FROM Books;
+
+
+SELECT * FROM Books
+WHERE Author = 'Rahul Sharma';
+
+SELECT * FROM Books
+WHERE Status = 'Reading';
